@@ -1,0 +1,1 @@
+Stay updated with the latest changes and improvements. Refer to the Changelog file for details on new features, fixes, and updates.
