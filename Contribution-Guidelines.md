@@ -36,3 +36,38 @@ We appreciate code contributions! Follow these steps to make a pull request:
     - Navigate to the main repository.
     - Click the "Pull Request" tab, and then "New Pull Request."
     - Describe your changes and reference any related issues.
+
+<hr>
+
+### Code Style Guidelines
+- Follow clean and consistent coding standards.
+- Use descriptive variable and function names.
+- Add comments where necessary for clarity.
+
+<hr>
+
+### Commit Messages
+Write clear and meaningful commit messages. Follow this format:
+
+-Add: For adding new features.
+- Fix: For bug fixes.
+- Update: For small changes or enhancements.
+- Docs: For changes to documentation.
+
+Example:
+
+`Add: Support for custom layout fits`
+
+`Fix: Animation not loading in specific environments`
+
+<hr>
+
+### Code of Conduct
+
+By contributing, you agree to abide by our [Code of Conduct](https://github.com/LucasCGG/rive-animation-handler/wiki/Contribution-Guidelines/_edit#), which ensures a welcoming and inclusive environment for all.
+
+<hr>
+
+### Questions?
+
+If you have any questions or need assistance, feel free to open an issue or reach out to the maintainers. We’re here to help!
