@@ -1,0 +1,1 @@
+This plugin is licensed under the [MIT License](https://github.com/LucasCGG/rive-animation-handler/blob/main/LICENSE). Feel free to use, modify, and distribute as per the terms of the license.
